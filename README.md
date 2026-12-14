@@ -1,6 +1,6 @@
 # planck-bin
 
-Pastebin for Cloudflare Workers with D1 storage. API compatible with haste-server.
+Pastebin for Cloudflare Workers with D1 storage.
 
 [Demo](https://planck-bin.sigman78.workers.dev/)
 
