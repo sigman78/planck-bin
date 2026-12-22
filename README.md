@@ -29,6 +29,7 @@ uses Node.js and Redis; this version is rewritten in TypeScript with Vite and ru
 ```bash
 pnpm install
 pnpm db:migrate:local
+pnpm build
 pnpm dev          # http://localhost:8787
 ```
 
