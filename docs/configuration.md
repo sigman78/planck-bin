@@ -5,6 +5,7 @@
 ```bash
 pnpm install
 pnpm db:migrate:local
+pnpm build
 pnpm dev          # http://localhost:8787
 ```
 
